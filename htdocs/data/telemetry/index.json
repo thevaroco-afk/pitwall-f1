@@ -1,6 +1,76 @@
 {
  "sessions": [
   {
+   "id": "2026-22-race",
+   "year": 2026,
+   "round": 22,
+   "event": "Qatar Grand Prix",
+   "country": "Qatar",
+   "location": "Lusail",
+   "session": "Race",
+   "sessionName": "Corrida",
+   "date": "2026-11-29T16:00:00+00:00",
+   "drivers": [
+    "ANT",
+    "RUS",
+    "PIA",
+    "VER",
+    "NOR",
+    "HAM",
+    "LEC",
+    "HAD",
+    "LAW",
+    "BOR",
+    "BEA",
+    "HUL",
+    "COL",
+    "GAS",
+    "SAI",
+    "CAM",
+    "ALB",
+    "PER",
+    "BOT",
+    "ALO",
+    "STR",
+    "LIN"
+   ]
+  },
+  {
+   "id": "2026-22-qualifying",
+   "year": 2026,
+   "round": 22,
+   "event": "Qatar Grand Prix",
+   "country": "Qatar",
+   "location": "Lusail",
+   "session": "Qualifying",
+   "sessionName": "Qualificação",
+   "date": "2026-11-28T18:00:00+00:00",
+   "drivers": [
+    "RUS",
+    "ANT",
+    "NOR",
+    "PIA",
+    "HAD",
+    "VER",
+    "LEC",
+    "LIN",
+    "HAM",
+    "LAW",
+    "BEA",
+    "GAS",
+    "BOR",
+    "COL",
+    "CAM",
+    "HUL",
+    "SAI",
+    "ALB",
+    "ALO",
+    "STR",
+    "BOT",
+    "PER"
+   ]
+  },
+  {
    "id": "2026-21-race",
    "year": 2026,
    "round": 21,
@@ -1661,5 +1731,5 @@
    ]
   }
  ],
- "updated": "2026-11-23T10:38:47+00:00"
+ "updated": "2026-11-30T08:34:33+00:00"
 }
