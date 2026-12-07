@@ -1,6 +1,75 @@
 {
  "sessions": [
   {
+   "id": "2026-23-race",
+   "year": 2026,
+   "round": 23,
+   "event": "Abu Dhabi Grand Prix",
+   "country": "United Arab Emirates",
+   "location": "Yas Marina",
+   "session": "Race",
+   "sessionName": "Corrida",
+   "date": "2026-12-06T13:00:00+00:00",
+   "drivers": [
+    "VER",
+    "PIA",
+    "ANT",
+    "RUS",
+    "NOR",
+    "HAM",
+    "LEC",
+    "HAD",
+    "GAS",
+    "BEA",
+    "COL",
+    "HUL",
+    "LAW",
+    "SAI",
+    "CAM",
+    "ALO",
+    "ALB",
+    "STR",
+    "PER",
+    "BOR",
+    "BOT"
+   ]
+  },
+  {
+   "id": "2026-23-qualifying",
+   "year": 2026,
+   "round": 23,
+   "event": "Abu Dhabi Grand Prix",
+   "country": "United Arab Emirates",
+   "location": "Yas Marina",
+   "session": "Qualifying",
+   "sessionName": "Qualificação",
+   "date": "2026-12-05T14:00:00+00:00",
+   "drivers": [
+    "HAD",
+    "ANT",
+    "RUS",
+    "VER",
+    "PIA",
+    "HAM",
+    "NOR",
+    "LEC",
+    "LIN",
+    "LAW",
+    "GAS",
+    "HUL",
+    "COL",
+    "BEA",
+    "SAI",
+    "BOR",
+    "ALB",
+    "CAM",
+    "ALO",
+    "STR",
+    "BOT",
+    "PER"
+   ]
+  },
+  {
    "id": "2026-22-race",
    "year": 2026,
    "round": 22,
@@ -1731,5 +1800,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T08:34:33+00:00"
+ "updated": "2026-12-07T20:27:50+00:00"
 }
